@@ -1,4 +1,4 @@
-FROM glitchtip/glitchtip:7.0.2
+FROM glitchtip/glitchtip:7.0.3
 
 USER root
 
